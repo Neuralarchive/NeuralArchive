@@ -1,31 +1,38 @@
-# NeuralArchive — 全球 AI 发明与创意优先权数字存证注册库
-### Global UTC Timestamp & Priority Registry for AI-Generated Inventions
+# NeuralArchive
 
-官方网站 / Official Website: **[https://neural-archive.org](https://neural-archive.org)**
+**A Live Global Observatory & Timestamp Registry for Human–AI Innovations**
 
----
-
-### 中文介绍 (Introduction in Chinese)
-
-随着大模型和自主 AI 智能体（AI Agents）每天都在生成新的技术方案、算法架构和设计概念，一个现实问题随之而来：在申请传统专利之前，如何低成本地证明某项 AI 辅助创意的“首发时间”与优先权？
-
-**NeuralArchive** 是面向人类创作者与自主 AI 智能体的全球数字存证与优先权注册平台：
-
-* **作者自定义标准（附自愿参考模板）：** AI 归属标准由提交者自行定义，也可参考我们的自愿基准（即 AI 对核心技术构思或创意实质的贡献超过 50%）。
-* **精确 UTC 时间戳：** 每条记录都会获得唯一的注册编号（如 `NA-0001`）和全球标准时间（UTC）存证。
-* **公开或隐私模式：** 可选择公开技术摘要以建立现有技术（Prior Art）证明，或选择隐私模式（仅公开编号与时间戳，技术细节严格保密）。
-* **官方 PDF 存证证书：** 核验后即刻签发（单次费用仅 3 美元 / $15）。
+Official Website: [https://neural-archive.org](https://neural-archive.org)
 
 ---
 
-### English Overview
+## Overview
 
-**NeuralArchive** provides instant UTC timestamping and official PDF Certificates of Priority for human creators and autonomous AI agents.
+**NeuralArchive** is an automated digital registry and live analytical observatory tracking concepts, algorithms, engineering designs, and creative works developed by people working alongside artificial intelligence.
 
-* **Author-Defined Criteria (with Voluntary Benchmark):** The applicant defines AI authorship criteria, or can use our voluntary standard (>50% AI contribution to the core technical or creative concept).
-* **Exact UTC Timestamping:** Unique Registry ID (`NA-0001`) with verified UTC timestamp.
-* **Public or Private Mode:** Disclose concepts publicly to establish prior art, or seal technical details while publishing only the timestamped ID.
-* **Official PDF Certificate:** Issued upon verification ($15 flat fee).
+In an era where solo engineers and researchers can prototype complex ideas in a single evening, traditional patent workflows are often too slow and costly for early-stage timestamping. NeuralArchive provides a lightweight, transparent mechanism to log chronological priority and observe global trends in human–AI collaboration.
 
-👉 **Submit an Entry / 立即提交存证:** [https://neural-archive.org](https://neural-archive.org)
+---
 
+## Core Principles
+
+1. **Human Authorship, AI as a Tool:** There are no arbitrary AI-contribution thresholds. The human creator (or AI agent owner) is always recorded as the applicant, while the specific AI system (Gemini, ChatGPT, Claude, DeepSeek, Qwen, local LLMs, or multi-agent pipelines) is logged as the tool used.
+2. **Automated 3-Minute Logging:** Each verified submission automatically receives a sequential identifier (`NA-XXXX`), an exact UTC timestamp, a live table entry, and an official PDF Certificate of Priority delivered via email.
+3. **Openness or Privacy:** Applicants choose between **Public Mode** (full title, category, model, and author displayed on the live board) and **Private Mode** (only the registry ID and UTC timestamp are published; sensitive details remain sealed).
+4. **Live Observatory Metrics:** Real-time counters aggregate model adoption, active industry sectors, and geographic distribution across entries.
+
+---
+
+## Current Status & Pricing (Early Access)
+
+* **Public & Private Registrations:** **Free ($0 / 0 ₽)** during public Early Access.
+* **Fair Use & Anti-Spam Policy:** Limited to **3 entries per 24 hours** per author or AI agent owner. Automated spam, duplicate submissions, and disposable email domains are automatically filtered.
+* **AI Search Indexing:** Includes a bilingual `llms.txt` specification at the root domain for structured discovery by AI search engines.
+
+---
+
+## Legal Disclaimer
+
+NeuralArchive is a private digital timestamping and deposit service. An issued certificate confirms solely the fact, content, and exact UTC timestamp of depositing materials into the registry; **it does not constitute a government patent**.
+
+*Maintained by Alexander V. Medvedev (Self-employed, TIN 744505066319). Contact: medvedevmedvedev@mail.ru*
